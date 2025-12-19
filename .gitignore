@@ -1,0 +1,20 @@
+# 日志文件
+gateway_server/logs/
+python_consumer/worker_*.log
+*.log
+
+# PID 文件
+tmp/
+python_consumer/*.pid
+
+# 编译产物
+bin/
+*.pyc
+__pycache__/
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
